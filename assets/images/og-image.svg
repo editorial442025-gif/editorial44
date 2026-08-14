@@ -1,0 +1,24 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#F7F4F2"/>
+  <rect x="72" y="72" width="1056" height="486" rx="36" fill="white" stroke="#E8E0DA"/>
+  <rect x="110" y="110" width="142" height="142" rx="34" fill="url(#paint0_linear)"/>
+  <path d="M155 170L186 231H214V150H198V214H180L153 166L180 118H198V118H214V118V69H186L155 170Z" fill="white"/>
+  <text x="110" y="318" fill="#2A3550" font-family="Arial, sans-serif" font-size="72" font-weight="700">Editorial44</text>
+  <text x="110" y="400" fill="#47597E" font-family="Arial, sans-serif" font-size="54" font-weight="600">Conteúdo preciso.</text>
+  <text x="110" y="462" fill="#705A89" font-family="Arial, sans-serif" font-size="54" font-weight="600">Comunicação que faz sentido.</text>
+  <path d="M729 182H1003" stroke="#D381D4" stroke-width="4" stroke-linecap="round"/>
+  <path d="M729 242H975" stroke="#47597E" stroke-width="4" stroke-linecap="round"/>
+  <path d="M729 302H909" stroke="#E6D399" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="867" cy="430" r="82" fill="url(#paint1_linear)" fill-opacity="0.18"/>
+  <circle cx="944" cy="408" r="56" fill="#CFDAC7" fill-opacity="0.5"/>
+  <defs>
+    <linearGradient id="paint0_linear" x1="110" y1="110" x2="252" y2="252" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#705A89"/>
+      <stop offset="1" stop-color="#47597E"/>
+    </linearGradient>
+    <linearGradient id="paint1_linear" x1="785" y1="348" x2="949" y2="512" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D381D4"/>
+      <stop offset="1" stop-color="#47597E"/>
+    </linearGradient>
+  </defs>
+</svg>
