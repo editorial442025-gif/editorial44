@@ -7,9 +7,9 @@
     <meta property="og:title" content="Editorial44" />
     <meta property="og:description" content="Conteúdo preciso. Comunicação que faz sentido." />
     <meta property="og:type" content="website" />
-    <meta property="og:image" content="assets/images/og-image.jpg" />
+    <meta property="og:image" content="images/logo/logo-editorial44.svg" />
     <title>Editorial44 | Conteúdo preciso. Comunicação que faz sentido.</title>
-    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+    <link rel="icon" type="image/svg+xml" href="images/logo/logo-editorial44.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -20,7 +20,7 @@
         "@type": "Organization",
         "name": "Editorial44",
         "url": "https://example.com",
-        "logo": "assets/icons/favicon.svg",
+        "logo": "images/logo/logo-editorial44.svg",
         "description": "Agência editorial e estratégica focada em conteúdo, revisão, compliance, comunicação e design.",
         "sameAs": [
           "https://instagram.com",
@@ -30,6 +30,7 @@
     </script>
   </head>
   <body>
+    <div class="progress-indicator" aria-hidden="true"><span id="progressBar"></span></div>
     <div id="top" class="page-top-anchor" aria-hidden="true"></div>
     <header class="site-header">
       <div class="container header-inner">
@@ -47,9 +48,11 @@
         <nav class="site-nav" id="site-menu" aria-label="Menu principal">
           <ul>
             <li><a href="index.html#top">Início</a></li>
-            <li><a href="#especialistas">Sobre</a></li>
+            <li><a href="#expertise">Expertise</a></li>
             <li><a href="#servicos">Serviços</a></li>
+            <li><a href="#como-trabalhamos">Como trabalhamos</a></li>
             <li><a href="#blog">Blog</a></li>
+            <li><a href="#sobre">Sobre</a></li>
             <li><a href="#contato">Contato</a></li>
           </ul>
           <a class="btn btn-primary nav-cta" href="https://wa.me/5511999999999?text=Ol%C3%A1%21%20Gostaria%20de%20conversar%20sobre%20um%20projeto%20da%20Editorial44." target="_blank" rel="noreferrer">Vamos conversar</a>
@@ -61,29 +64,52 @@
       <section class="hero section">
         <div class="hero-bg" aria-hidden="true">
           <div class="hero-grid-lines"></div>
-          <div class="hero-blur hero-blur-one"></div>
-          <div class="hero-blur hero-blur-two"></div>
-          <div class="hero-orbit hero-orbit-one"></div>
-          <div class="hero-orbit hero-orbit-two"></div>
+          <div class="hero-blur hero-blur-one" data-parallax data-speed="0.12" aria-hidden="true"></div>
+          <div class="hero-blur hero-blur-two" data-parallax data-speed="0.18" aria-hidden="true"></div>
+          <div class="hero-orbit hero-orbit-one" data-parallax data-speed="0.1" aria-hidden="true"></div>
+          <div class="hero-orbit hero-orbit-two" data-parallax data-speed="0.14" aria-hidden="true"></div>
         </div>
 
         <div class="container hero-grid">
           <div class="hero-copy reveal">
             <p class="eyebrow">EDITORIAL · SCIENTIFIC · COMMUNICATION</p>
-            <h1>
-              <span class="hero-title-main">Conteúdo preciso.</span>
-              <span class="hero-title-secondary">Comunicação que faz sentido.</span>
+            <h1 class="hero-heading" aria-label="Da estratégia à campanha. Do conteúdo à percepção.">
+              <span class="hero-line"><span class="hero-word">Da</span> <span class="hero-word hero-word--accent">estratégia</span></span>
+              <span class="hero-line"><span class="hero-word">à</span> <span class="hero-word">campanha.</span></span>
+              <span class="hero-line"><span class="hero-word">Do</span> <span class="hero-word hero-word--accent">conteúdo</span> <span class="hero-word">à</span></span>
+              <span class="hero-line"><span class="hero-word">percepção.</span></span>
             </h1>
             <p class="lead">
-              Unimos revisão, compliance, estratégia e design para transformar conhecimento em comunicação clara, confiável e relevante.
+              Criamos marcas, conteúdos e materiais que unem clareza, criatividade e responsabilidade.
+            </p>
+            <p class="hero-support">
+              Branding, comunicação, conteúdo, design, produção editorial e compliance trabalhando juntos.
             </p>
             <div class="hero-actions">
-              <a class="btn btn-primary" href="#servicos">Conheça o que fazemos</a>
-              <a class="btn btn-secondary" href="https://wa.me/5511999999999?text=Ol%C3%A1%21%20Gostaria%20de%20conversar%20sobre%20um%20projeto%20da%20Editorial44." target="_blank" rel="noreferrer">Vamos conversar <span aria-hidden="true">→</span></a>
+              <a class="btn btn-primary" href="#expertise">Conheça nossa expertise</a>
+              <a class="btn btn-primary" href="https://wa.me/5511999999999?text=Ol%C3%A1%21%20Gostaria%20de%20conversar%20sobre%20um%20projeto%20da%20Editorial44." target="_blank" rel="noreferrer">Vamos conversar <span aria-hidden="true">→</span></a>
+            </div>
+
+            <div class="hero-metrics" aria-label="Principais atributos da Editorial44">
+              <div class="metric-box">
+                <strong>Branding</strong>
+                <span>presença</span>
+              </div>
+              <div class="metric-box">
+                <strong>Conteúdo</strong>
+                <span>clareza</span>
+              </div>
+              <div class="metric-box">
+                <strong>Compliance</strong>
+                <span>rigor</span>
+              </div>
             </div>
           </div>
 
           <div class="hero-visual reveal" aria-label="Vídeo editorial da Editorial44">
+            <div class="hero-44" data-parallax data-speed="0.18" aria-hidden="true">44</div>
+            <div class="hero-cursor-follower" aria-hidden="true"><span>44</span></div>
+            <div class="video-mark" aria-hidden="true">EDITORIAL44 — 01</div>
             <div class="video-frame hero-video-frame">
               <video
                 class="video-element"
@@ -92,51 +118,104 @@
                 loop
                 playsinline
                 preload="metadata"
-                poster="https://images.unsplash.com/photo-1517849845537-4d257902454a?auto=format&fit=crop&w=1400&q=80"
-                aria-label="Vídeo de meme"
+                poster="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=1400&q=80"
+                aria-label="Vídeo interativo"
               >
-                <source src="https://videos.pexels.com/video-files/855120/855120-hd_1920_1080_25fps.mp4" type="video/mp4" />
+                <source src="https://videos.pexels.com/video-files/8125994/8125994-hd_1920_1080_25fps.mp4" type="video/mp4" />
               </video>
               <div class="video-overlay"></div>
             </div>
           </div>
+        </div>
+
+        <div class="scroll-indicator" aria-label="Indicador de rolagem" aria-hidden="true">
+          <span>SCROLL</span>
+          <span class="scroll-line"></span>
         </div>
       </section>
 
       <section class="positioning section section-soft">
         <div class="container narrow reveal">
           <p class="eyebrow text-center">Posicionamento</p>
-          <h2 class="section-title center">Comunicar bem vai além de parecer bonito.</h2>
+          <h2 class="section-title center">Criatividade de um lado. Rigor do outro.</h2>
           <p class="positioning-text">
-            Uma comunicação consistente precisa ser clara, estratégica e confiável. Na Editorial44,
-            combinamos conhecimento editorial, revisão, compliance e comunicação para ajudar empresas a
-            transformar informações complexas em materiais que realmente fazem sentido para quem recebe.
+            Na Editorial44, os dois trabalham juntos.
           </p>
-          <div class="accent-words" aria-label="Palavras-chave de posicionamento">
-            <span>clareza</span>
-            <span>credibilidade</span>
-            <span>consistência</span>
-            <span>estratégia</span>
+        </div>
+      </section>
+
+      <section class="differential section" id="expertise">
+        <div class="container reveal">
+          <div class="differential-grid">
+            <div class="differential-column differential-left">
+              <span class="differential-label">Agência Criativa</span>
+              <ul class="differential-list">
+                <li>Branding</li>
+                <li>Identidade visual</li>
+                <li>Comunicação</li>
+                <li>Campanhas</li>
+                <li>Social Media</li>
+                <li>Conteúdo</li>
+                <li>Design</li>
+                <li>Digital</li>
+                <li>Sites</li>
+                <li>Apresentações</li>
+              </ul>
+              <p>Estratégia e criatividade para transformar negócios, ideias e informações em comunicação.</p>
+            </div>
+
+            <div class="differential-center">
+              <div class="editorial44-mark">Editorial44</div>
+              <p class="differential-center-copy">Comunicação que une criatividade e precisão.</p>
+              <div class="differential-connector" aria-hidden="true">
+                <span class="connector-line line-left"></span>
+                <span class="connector-orb orb-left"></span>
+                <span class="connector-core">44</span>
+                <span class="connector-orb orb-right"></span>
+                <span class="connector-line line-right"></span>
+              </div>
+            </div>
+
+            <div class="differential-column differential-right">
+              <span class="differential-label">Expertise Técnica</span>
+              <ul class="differential-list">
+                <li>Revisão</li>
+                <li>Compliance</li>
+                <li>Produção editorial</li>
+                <li>Conteúdo técnico-científico</li>
+                <li>Adequação de linguagem</li>
+                <li>Coordenação editorial</li>
+                <li>Materiais científicos</li>
+                <li>Validação de conteúdo</li>
+              </ul>
+              <p>Cuidado editorial, clareza e responsabilidade para projetos que exigem mais atenção ao conteúdo.</p>
+            </div>
+          </div>
+
+          <div class="differential-closing">
+            <p>Nem só criatividade. Nem só técnica.</p>
+            <span>Criamos comunicações que precisam funcionar nos dois lados.</span>
           </div>
         </div>
       </section>
 
-      <section class="pillars section" id="especialistas">
+      <section class="pillars section" id="expertise-legacy">
         <div class="container">
           <div class="section-heading reveal">
-            <p class="eyebrow">Sobre</p>
-            <h2 class="section-title">Duas expertises. Um mesmo objetivo: comunicar com inteligência.</h2>
+            <span class="section-kicker">01 / Expertise</span>
+            <p class="eyebrow">Expertise</p>
+            <h2 class="section-title">Diferentes especialidades. Uma mesma direção.</h2>
           </div>
 
           <div class="pillar-grid">
             <article class="pillar pillar-scientific reveal">
               <div class="pillar-header">
-                <span class="pillar-kicker">Scientific</span>
+                <span class="pillar-kicker">Editorial &amp; Scientific</span>
                 <span class="pillar-number">01</span>
               </div>
-              <h3>Rigor onde a informação precisa ser precisa.</h3>
+              <h3>Produção, revisão e organização de conteúdos com rigor.</h3>
               <p>
-                Revisão, conteúdo científico, compliance e coordenação editorial para projetos que exigem clareza,
+                Conteúdos técnico-científicos, revisão editorial e estrutura clara para materiais que exigem precisão,
                 consistência e responsabilidade.
               </p>
               <ul>
@@ -145,25 +224,40 @@
                 <li>Coordenação editorial</li>
                 <li>Infográficos e e-books</li>
               </ul>
-              <a class="text-link" href="#servicos">Conhecer Scientific</a>
             </article>
 
             <article class="pillar pillar-communication reveal">
               <div class="pillar-header">
-                <span class="pillar-kicker">Communication</span>
+                <span class="pillar-kicker">Estratégia &amp; Compliance</span>
                 <span class="pillar-number">02</span>
               </div>
-              <h3>Estratégia para sua empresa ser percebida como merece.</h3>
+              <h3>Mensagem com contexto, clareza e segurança.</h3>
               <p>
-                Transformamos posicionamento, identidade e conteúdo em uma comunicação profissional, coerente e relevante.
+                Análise de contexto, linguagem, posicionamento e adequação para comunicar com coerência e mais segurança.
               </p>
               <ul>
                 <li>Estratégia de comunicação</li>
-                <li>Identidade visual</li>
-                <li>Redes sociais e conteúdo</li>
-                <li>Materiais institucionais</li>
+                <li>Planejamento editorial</li>
+                <li>Mensagens de marca</li>
+                <li>Adequação de linguagem</li>
               </ul>
-              <a class="text-link" href="#servicos">Conhecer Communication</a>
+            </article>
+
+            <article class="pillar pillar-creative reveal">
+              <div class="pillar-header">
+                <span class="pillar-kicker">Comunicação &amp; Design</span>
+                <span class="pillar-number">03</span>
+              </div>
+              <h3>Da informação à apresentação, com presença e impacto.</h3>
+              <p>
+                Transformamos conteúdo em materiais visuais profissionais, consistentes e alinhados à percepção que a marca quer transmitir.
+              </p>
+              <ul>
+                <li>Identidade visual</li>
+                <li>Apresentações e materiais institucionais</li>
+                <li>Conteúdo para redes e web</li>
+                <li>Design editorial</li>
+              </ul>
             </article>
           </div>
         </div>
@@ -186,6 +280,25 @@
           <p class="integration-copy">
             Porque uma boa comunicação não começa no layout. Começa na informação.
           </p>
+        </div>
+      </section>
+
+      <section class="authority section">
+        <div class="container reveal">
+          <div class="authority-grid">
+            <article class="authority-item">
+              <span class="authority-kicker">Multidisciplinar</span>
+              <h3>Projetos vistos por diferentes perspectivas.</h3>
+            </article>
+            <article class="authority-item">
+              <span class="authority-kicker">Técnico + criativo</span>
+              <h3>Rigor no conteúdo sem abrir mão da comunicação.</h3>
+            </article>
+            <article class="authority-item">
+              <span class="authority-kicker">Do início ao fim</span>
+              <h3>Um fluxo integrado para reduzir ruídos durante o projeto.</h3>
+            </article>
+          </div>
         </div>
       </section>
 
@@ -220,8 +333,9 @@
       <section class="services section" id="servicos">
         <div class="container">
           <div class="section-heading reveal">
+            <span class="section-kicker">02 / Serviços</span>
             <p class="eyebrow">Serviços</p>
-            <h2 class="section-title">O que fazemos para transformar informação em percepção.</h2>
+            <h2 class="section-title">Como podemos ajudar</h2>
           </div>
 
           <div class="service-stack">
@@ -345,11 +459,37 @@
         </div>
       </section>
 
-      <section class="process section section-soft">
+      <section class="b2b-intro section section-soft">
+        <div class="container reveal">
+          <div class="b2b-layout">
+            <div class="b2b-copy">
+              <p class="eyebrow">B2B</p>
+              <h2>Projetos B2B pedem mais do que uma boa arte.</h2>
+              <p>
+                Existem materiais que precisam conversar ao mesmo tempo com marketing, vendas, áreas técnicas e clientes.
+              </p>
+              <p>
+                É nesse encontro entre conteúdo, estratégia e execução que a Editorial44 atua.
+              </p>
+            </div>
+
+            <div class="b2b-points" aria-label="Áreas de atuação em projetos B2B">
+              <span>Comunicação institucional</span>
+              <span>Técnico-científica</span>
+              <span>Comercial</span>
+              <span>Promocional</span>
+              <span>Educacional</span>
+              <span>Digital</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="process section section-soft" id="como-trabalhamos">
         <div class="container reveal">
           <div class="section-heading">
-            <p class="eyebrow">Como trabalhamos</p>
-            <h2 class="section-title">Da informação à comunicação.</h2>
+            <p class="eyebrow">Metodologia</p>
+            <h2 class="section-title">Um projeto bem estruturado começa antes da criação.</h2>
           </div>
 
           <div class="process-grid">
@@ -410,10 +550,11 @@
         </div>
       </section>
 
-      <section class="team section section-soft" id="equipe">
+      <section class="team section section-soft" id="sobre">
         <div class="container">
           <div class="section-heading reveal">
-            <p class="eyebrow">Sobre</p>
+            <span class="section-kicker">04 / Equipe</span>
+            <p class="eyebrow">Equipe</p>
             <h2 class="section-title">Especialistas diferentes. Um olhar integrado.</h2>
           </div>
 
@@ -538,10 +679,11 @@
       <section class="final-cta section">
         <div class="container reveal">
           <div class="cta-box">
-            <p class="eyebrow">Converse com a Editorial44</p>
-            <h2>Sua empresa já tem valor.<br />A comunicação precisa mostrar isso.</h2>
-            <p>Vamos entender o momento do seu negócio e identificar como podemos ajudar.</p>
-            <a class="btn btn-primary" href="https://wa.me/5511999999999?text=Ol%C3%A1%21%20Gostaria%20de%20conversar%20sobre%20um%20projeto%20da%20Editorial44." target="_blank" rel="noreferrer">Conversar pelo WhatsApp</a>
+            <p class="eyebrow">Vamos conversar</p>
+            <h2>Seu negócio já é bom. A comunicação precisa mostrar isso.</h2>
+            <p>Pode ser um projeto técnico, uma nova marca, uma apresentação ou aquele Instagram que precisa finalmente fazer sentido.</p>
+            <a class="btn btn-primary" href="https://wa.me/5511999999999?text=Ol%C3%A1%21%20Gostaria%20de%20conversar%20sobre%20um%20projeto%20da%20Editorial44." target="_blank" rel="noreferrer">Vamos conversar <span aria-hidden="true">→</span></a>
+            <p class="cta-small">Pode chegar com briefing. Pode chegar só com a ideia.</p>
           </div>
         </div>
       </section>
@@ -561,7 +703,7 @@
           <h3>Menu</h3>
           <ul class="footer-links">
             <li><a href="index.html#top">Início</a></li>
-            <li><a href="#especialistas">Sobre</a></li>
+            <li><a href="#expertise">Expertise</a></li>
             <li><a href="#servicos">Serviços</a></li>
             <li><a href="#blog">Blog</a></li>
             <li><a href="#contato">Contato</a></li>
@@ -595,6 +737,8 @@
         </div>
       </div>
     </footer>
+
+    <a class="scroll-top" href="#top" aria-label="Voltar ao topo">↑</a>
 
     <a class="whatsapp-float" href="https://wa.me/5511999999999?text=Ol%C3%A1%21%20Gostaria%20de%20conversar%20sobre%20um%20projeto%20da%20Editorial44." target="_blank" rel="noreferrer" aria-label="Falar com a Editorial44 no WhatsApp">
       <span aria-hidden="true">✦</span>
