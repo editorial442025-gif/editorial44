@@ -206,49 +206,11 @@ const setupScrollTopButton = () => {
   window.addEventListener('scroll', toggleVisibility, { passive: true });
 };
 
-const setupContextCursor = () => {
-  const cursor = document.createElement('div');
-  cursor.className = 'cursor-follower';
-  cursor.textContent = 'ver';
-  document.body.appendChild(cursor);
-
-  if (window.matchMedia('(pointer: coarse)').matches) {
-    cursor.remove();
-    return;
-  }
-
-  const interactiveTargets = document.querySelectorAll('a, button, .service-item, .team-card, .blog-card, .metric-box, .btn');
-
-  const moveCursor = (event) => {
-    cursor.style.opacity = '1';
-    cursor.style.left = `${event.clientX}px`;
-    cursor.style.top = `${event.clientY}px`;
-  };
-
-  document.addEventListener('pointermove', moveCursor, { passive: true });
-  document.addEventListener('pointerleave', () => {
-    cursor.style.opacity = '0';
-  }, { passive: true });
-
-  interactiveTargets.forEach((target) => {
-    target.addEventListener('pointerenter', () => {
-      cursor.classList.add('is-active');
-      cursor.textContent = 'ver';
-    });
-
-    target.addEventListener('pointerleave', () => {
-      cursor.classList.remove('is-active');
-      cursor.textContent = 'ver';
-    });
-  });
-};
-
 const setupHeroInteractions = () => {
   const hero = document.querySelector('.hero');
   const heroVisual = document.querySelector('.hero-visual');
   const heroVideo = document.querySelector('.hero-video-frame');
   const hero44 = document.querySelector('.hero-44');
-  const cursorFollower = document.querySelector('.hero-cursor-follower');
   const scrollIndicator = document.querySelector('.scroll-indicator');
   const heroCopy = document.querySelector('.hero-copy');
   const buttons = document.querySelectorAll('.btn');
@@ -336,10 +298,6 @@ const setupHeroInteractions = () => {
     state.targetRotateX = y * -2;
     state.targetRotateY = x * 1.8;
 
-    if (cursorFollower) {
-      cursorFollower.style.left = `${event.clientX - rect.left}px`;
-      cursorFollower.style.top = `${event.clientY - rect.top}px`;
-    }
   };
 
   hero.addEventListener('pointermove', updatePointer, { passive: true });
@@ -348,14 +306,6 @@ const setupHeroInteractions = () => {
     state.targetY = 0;
     state.targetRotateX = 0;
     state.targetRotateY = 0;
-    if (cursorFollower) {
-      cursorFollower.style.opacity = '0';
-    }
-  }, { passive: true });
-  hero.addEventListener('pointerenter', () => {
-    if (cursorFollower) {
-      cursorFollower.style.opacity = '1';
-    }
   }, { passive: true });
 
   window.addEventListener('scroll', () => {
@@ -467,7 +417,6 @@ document.addEventListener('DOMContentLoaded', () => {
   setupActiveNav();
   setupTopLink();
   setupScrollTopButton();
-  setupContextCursor();
   setupHeroInteractions();
   setupParallax();
   setupEditorialHighlights();
